@@ -1,0 +1,20 @@
+# Log files
+log.txt
+bots_log.txt
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+
+# Sensitive files
+# Note: config.php contains tokens, consider using environment variables
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
